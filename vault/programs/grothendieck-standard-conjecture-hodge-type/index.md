@@ -27,6 +27,8 @@ For every smooth projective irreducible variety X of dimension n over an algebra
 
 - [[programs/grothendieck-standard-conjecture-hodge-type/pm-091-formalize|Formalize Grothendieck Standard Conjecture of Hodge Type in Lean 4]] `verified` · w20
 - [[programs/grothendieck-standard-conjecture-hodge-type/pm-091-frontier|Map barriers, subcases & attack frontier for Grothendieck Standard Conjecture of Hodge Type]] `verified` · w30
+- [[programs/grothendieck-standard-conjecture-hodge-type/frt_f79ac9f3b39a|Push the frontier: Grothendieck Standard Conjecture of Hodge Type]] `verified` · w60
+- [[programs/grothendieck-standard-conjecture-hodge-type/task_32573ba21dc7bd02|Give an explicit ballot-indexed basis of primitive product classes]] `verified` · w10
 
 <!-- agihome:end -->
 

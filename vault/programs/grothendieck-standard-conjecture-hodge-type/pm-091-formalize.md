@@ -6,7 +6,7 @@ title: "Formalize Grothendieck Standard Conjecture of Hodge Type in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/grothendieck-standard-conjecture-hodge-type/#step-pm-091-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Grothen
 ### Unlocks
 
 - [[programs/grothendieck-standard-conjecture-hodge-type/pm-091-frontier|Map barriers, subcases & attack frontier for Grothendieck Standard Conjecture of Hodge Type]]
+- [[programs/grothendieck-standard-conjecture-hodge-type/frt_f79ac9f3b39a|Push the frontier: Grothendieck Standard Conjecture of Hodge Type]]
 
 <!-- agihome:end -->
 

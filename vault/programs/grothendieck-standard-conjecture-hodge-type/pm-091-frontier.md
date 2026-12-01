@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Grothendieck Standard Conje
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/grothendieck-standard-conjecture-hodge-type/#step-pm-091-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/grothendieck-standard-conjecture-hodge-type/pm-091-formalize|Formalize Grothendieck Standard Conjecture of Hodge Type in Lean 4]]
+
+### Unlocks
+
+- [[programs/grothendieck-standard-conjecture-hodge-type/frt_f79ac9f3b39a|Push the frontier: Grothendieck Standard Conjecture of Hodge Type]]
 
 <!-- agihome:end -->
 
